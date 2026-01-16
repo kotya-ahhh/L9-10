@@ -1,0 +1,18 @@
+[
+  {
+    "id": "med-1",
+    "name": "Aspirin",
+    "price": 5.5,
+    "isPrescriptionRequired": false,
+    "expiryDate": "2026-12-01T00:00:00.000Z",
+    "ingredients": [
+      "Acetylsalicylic acid",
+      "Starch"
+    ]
+  },
+  {
+    "id": "1ea4c1b1-96be-42b3-a06d-6de804cfdd64",
+    "price": null,
+    "isPrescriptionRequired": false
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "ph-1",
+    "fullName": "Svatko Igor",
+    "experienceYears": 5,
+    "isCertified": true,
+    "hireDate": "2023-05-20T09:00:00.000Z",
+    "specializations": ["General", "Compounding"]
+  }
+]
