@@ -20,12 +20,12 @@ class Router {
     delete(path, handler) { this.request('DELETE', path, handler); }
 
     findRoute(method, url) {
-        const routes = this.endpoints[method];
+        let routes = this.endpoints[method];
         if (!routes) return null;
 
-        for (const route of routes) {
-            const routeParts = route.path.split('/').filter(Boolean);
-            const urlParts = url.split('/').filter(Boolean);
+        for (let route of routes) {
+            let routeParts = route.path.split('/').filter(Boolean);
+            let urlParts = url.split('/').filter(Boolean);
 
             if (routeParts.length !== urlParts.length) continue;
 
@@ -34,8 +34,7 @@ class Router {
 
             for (let i = 0; i < routeParts.length; i++) {
                 if (routeParts[i].startsWith(':')) {
-                    // параметр (например, :id)
-                    const paramName = routeParts[i].slice(1);
+                    let paramName = routeParts[i].slice(1);
                     params[paramName] = urlParts[i];
                 } else if (routeParts[i] !== urlParts[i]) {
                     match = false;
